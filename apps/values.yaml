@@ -32,7 +32,6 @@ services:
   # daq services ###############################################################
   p48-rabbitmq:
   p48-blueapi:
-    targetRevision: ela/update_blueapi-1
   p48-nexus:
   p48-tiled:
   p48-sci-ui:
